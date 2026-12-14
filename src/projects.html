@@ -31,14 +31,18 @@
 
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2.5rem 2rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.25rem 1.5rem;
       max-width: 1200px;
       margin: 0 auto;
       padding: 2rem 2rem 5rem;
     }
 
-    @media (max-width: 800px) {
+    @media (max-width: 900px) {
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
       .projects-grid {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -62,7 +66,7 @@
     .project-tile:hover .project-image { transform: scale(1.06); }
 
     .project-title {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: var(--weight-semibold);
       line-height: 1.35;
       margin: 0.75rem 0 0;
