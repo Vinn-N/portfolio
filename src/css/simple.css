@@ -48,17 +48,18 @@ body { background: var(--bg-primary); }
 .home ul { margin: 0.5rem 0 0 1.25rem; padding: 0; list-style: disc; }
 .home li { font-size: 0.93rem; line-height: 1.65; margin-bottom: 0.2rem; }
 
-.home .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 1.75rem; }
+.home .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1.25rem; }
 .home .card { position: relative; }
 .home .card[hidden] { display: none; }
 .home .card-link { position: absolute; inset: 0; z-index: 3; }
 .home .card-info { color: var(--text-color); }
-.home .card-info { font-size: 0.9rem; line-height: 1.5; padding-top: 0.75rem; margin: 0; text-align: center; }
+.home .card-info { font-size: 0.85rem; line-height: 1.5; padding-top: 0.75rem; margin: 0; text-align: center; }
 
 #footer { background: transparent; }
 #footer .container { color: var(--text-color); opacity: 0.55; min-height: 100px; }
 
 @media (max-width: 700px) {
+  .home .grid { grid-template-columns: repeat(2, 1fr); }
   .home { padding: 4rem 1.25rem 3rem; }
   .home-head { gap: 1.1rem; }
   .home .photo { width: 76px; height: 76px; }
