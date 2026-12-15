@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoYo: Injection-Molded Yo-yo – Vinn Nguyen</title>
+  <meta name="description" content="Designed and manufactured 50 Kung Fu Panda yo-yos for MIT 2.008, from CAD and CNC-machined molds to injection molding, thermoforming and press-fit analysis." />
+  <link rel="icon" href="../assets/favicon/favicon.ico?v=2" />
+  <link rel="canonical" href="https://nguyenvinn.com/src/projects/project-yoyo.html" />
+  <meta name="theme-color" content="#F7F6F3" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Vinn Nguyen" />
+  <meta property="og:title" content="PoYo: Injection-Molded Yo-yo – Vinn Nguyen" />
+  <meta property="og:description" content="Designed and manufactured 50 Kung Fu Panda yo-yos for MIT 2.008, from CAD and CNC-machined molds to injection molding, thermoforming and press-fit analysis." />
+  <meta property="og:url" content="https://nguyenvinn.com/src/projects/project-yoyo.html" />
+  <meta property="og:image" content="https://nguyenvinn.com/src/assets/project/project-yoyo/finished.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"PoYo: Injection-Molded Yo-yo","description":"Designed and manufactured 50 Kung Fu Panda yo-yos for MIT 2.008, from CAD and CNC-machined molds to injection molding, thermoforming and press-fit analysis.","image":"https://nguyenvinn.com/src/assets/project/project-yoyo/finished.jpg","url":"https://nguyenvinn.com/src/projects/project-yoyo.html","author":{"@type":"Person","name":"Vinn Nguyen","url":"https://nguyenvinn.com/"}}</script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/utilities.css" />
+  <link rel="stylesheet" href="../css/project.css?v=2" />
+  <script src="../js/project.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-left">
+        <li><a class="nav-link" href="../../">&larr; Back to Portfolio</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="theme-switch">
+          <input type="checkbox" id="switch" />
+          <label class="toggle-icons" for="switch">
+            <img class="moon" src="../assets/moon.svg" alt="Dark" />
+            <img class="sun" src="../assets/sun.svg" alt="Light" />
+          </label>
+        </div>
+      </div>
+      <div class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+    </div>
+  </nav>
+
+  <main class="pp">
+    <h1>PoYo: Injection-Molded Yo-yo</h1>
+    <p class="pp-date">Fall 2026 &middot; MIT 2.008 Design and Manufacturing II</p>
+
+    <figure class="pp-fig narrow" style="margin-top:0"><img src="../assets/project/project-yoyo/finished.jpg" alt="The finished PoYo yo-yo" loading="lazy" /></figure>
+
+    <p style="margin-top:1.75rem"><b>Summary:</b> With Daniel Fernandez, Taeija-Lee Hall-Watts, Denisa Iljas, Joseph Mei and Akerke Nurakhmetova, I designed and manufactured a run of yo-yos modeled on Po from Kung Fu Panda. We took it from CAD through CNC-machined aluminum molds, injection molding, thermoforming and assembly, then measured the parts to check our shrinkage predictions and press fit (0.015 &plusmn; 0.003 in interference, C<sub>pk</sub> = 1.5).</p>
+
+    <p style="margin-bottom:0.3rem"><b>Skills</b></p>
+    <ul><li>Design for manufacturing in Fusion 360</li><li>Mold design, CAM and CNC machining</li><li>Injection molding and thermoforming</li><li>Press-fit design, shrinkage analysis and process capability</li></ul>
+
+    <hr />
+
+    <details class="pp-tab" open>
+      <summary><span class="pp-tab-name">Motivation</span><span class="pp-tab-blurb">Po from Kung Fu Panda</span></summary>
+      <div class="pp-tab-body">
+        <p>We started from childhood nostalgia, which led to our favorite movies, which led to Po from Kung Fu Panda. This scene in particular, with Po stuffing his face with dumplings, became the yo-yo we wanted to make.</p>
+        <figure class="pp-fig wide"><img src="../assets/project/project-yoyo/inspiration.jpg" alt="Po from Kung Fu Panda with a mouthful of dumplings" loading="lazy" /><p class="pp-cap">The reference. Image &copy; DreamWorks Animation.</p></figure>
+        <p>Whatever we designed had to meet the class requirements: two injection-molded polypropylene parts joined by a press fit with no adhesive, at least one thermoformed part, 50 identical yo-yos, a $250 team budget, and survival of a 4-foot drop.</p>
+      </div>
+    </details>
+    <details class="pp-tab">
+      <summary><span class="pp-tab-name">Design</span><span class="pp-tab-blurb">Translating Po into a yo-yo</span></summary>
+      <div class="pp-tab-body">
+        <p>The first CAD model reduced Po to the essentials: a black body with ears, and a white ring with cutouts for the eyes, nose and mouth.</p>
+        <figure class="pp-fig"><img src="../assets/project/project-yoyo/cad-initial.jpg" alt="Initial CAD render of the panda yo-yo" loading="lazy" /><p class="pp-cap">Initial CAD.</p></figure>
+        <p>From there the face became a stack of layers: a white outer part, a clear thermoformed part, a colored insert, and the black body.</p>
+        <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-yoyo/cad-layers.jpg" alt="Exploded render of the yo-yo layers" loading="lazy" /><img src="../assets/project/project-yoyo/cad-face.jpg" alt="CAD of the refined face with cheek and muzzle contours" loading="lazy" /></div><p class="pp-cap">The layer stack (left) and the refined face (right).</p></figure>
+        <h3>Design for manufacturing</h3>
+        <ul><li><b>Getting a 3D look on the ring</b> was hard to do in CAD, and took several iterations with fillets and merged bodies.</li><li><b>Sticker placement</b> was tedious and unforgiving, so we made the stickers larger to leave room for error.</li><li><b>Aligning the clear and white thermoformed parts</b> was tricky, so we added three alignment holes where the two connect.</li></ul>
+        <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-yoyo/exploded.jpg" alt="Exploded side view of one yo-yo half with insert and set screw" loading="lazy" /><img src="../assets/project/project-yoyo/cross-section.jpg" alt="Cross-section of the assembled yo-yo" loading="lazy" /></div><p class="pp-cap">One half exploded (left) and a cross-section of the full assembly (right).</p></figure>
+      </div>
+    </details>
+    <details class="pp-tab">
+      <summary><span class="pp-tab-name">Fabrication</span><span class="pp-tab-blurb">Mold CAM, machining, injection molding</span></summary>
+      <div class="pp-tab-body">
+        <p>We designed the molds in Fusion 360, generated the toolpaths, and CNC machined them from 4&times;4 in aluminum blanks.</p>
+        <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-yoyo/mold-cad.jpg" alt="CAD of the core mold for the face ring" loading="lazy" /><img src="../assets/project/project-yoyo/mold-machined.jpg" alt="The machined aluminum mold" loading="lazy" /></div><p class="pp-cap">The core mold in CAD (left) and after machining (right).</p></figure>
+        <p>Going from CAM to a working mold was the most difficult part of the project. We had trouble getting the shutoffs to seal properly for the ring, the surfaces that close against each other to form all the openings in Po&rsquo;s face, and it took iteration to adjust for non-idealities.</p>
+        <figure class="pp-fig"><img src="../assets/project/project-yoyo/molded-part.jpg" alt="White injection-molded face ring" loading="lazy" /><p class="pp-cap">The face ring off the injection molding machine.</p></figure>
+      </div>
+    </details>
+    <details class="pp-tab">
+      <summary><span class="pp-tab-name">Testing &amp; analysis</span><span class="pp-tab-blurb">Predicted vs. measured shrinkage and press fit</span></summary>
+      <div class="pp-tab-body">
+        <p>The yo-yo is held together by the press fit, so the interference between ring and body decides whether it survives the drop. Press-fit calculations and past yo-yos suggested 0.01&ndash;0.03 in would hold, and we aimed for 0.03 in.</p>
+        <p>We scaled the molds using shrinkage predictions from Fusion 360, then measured what the parts actually did:</p>
+        <ul><li><b>Body:</b> 2.0% predicted, 2.14% measured</li><li><b>Ring:</b> 2.4% predicted, 1.47% measured</li></ul>
+        <p>The body was close. The ring shrank much less than predicted, so it came out bigger than planned and halved our interference.</p>
+        <figure class="pp-fig"><img src="../assets/project/project-yoyo/measurements.jpg" alt="Histogram of measured ring hole and body diameters, separated by 0.015 inches of interference" loading="lazy" /><p class="pp-cap">Measured diameters of 100 ring holes and 77 bodies.</p></figure>
+        <p>We measured an interference of <b>0.015 &plusmn; 0.003 in</b> (3&sigma;, C<sub>pk</sub> = 1.5). That is smaller than intended but still inside the safe range, and every yo-yo press-fits rigidly.</p>
+      </div>
+    </details>
+    <details class="pp-tab">
+      <summary><span class="pp-tab-name">Results &amp; conclusion</span><span class="pp-tab-blurb">The finished PoYo and what we learned</span></summary>
+      <div class="pp-tab-body">
+        <figure class="pp-fig narrow"><img src="../assets/project/project-yoyo/finished.jpg" alt="The finished PoYo yo-yo, a panda face with a mouthful of dumplings" loading="lazy" /><p class="pp-cap">The finished PoYo.</p></figure>
+        <h3>What I took from it</h3>
+        <ul><li>Iteration is a core part of improving a design.</li><li>Specializing roles across the team let us optimize the manufacturing process.</li><li>Calculations don&rsquo;t always transfer to real-life behavior. Our ring shrinkage is the clearest example, and measuring parts is how we knew.</li></ul>
+      </div>
+    </details>
+  </main>
+
+  <footer id="footer">
+    <div class="container"><p>&copy; Vinn Nguyen</p></div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/owner.js?v=4" defer></script>
+</body>
+</html>

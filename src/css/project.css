@@ -121,3 +121,27 @@ html, body { height: auto !important; overflow-y: auto !important; }
   .pv-name { font-size: 0.6rem; padding: 0.1rem 0.4rem; left: 11px; top: -9px; }
   .pv-dot { width: 14px; height: 14px; left: -7px; top: -7px; }
 }
+
+/* ---- Folder-style collapsible tabs ---- */
+.pp-tab { margin-top: 0.75rem; border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 6px; overflow: hidden; }
+.pp hr + .pp-tab { margin-top: 2.5rem; }
+.pp-tab > summary {
+  display: flex; align-items: baseline; gap: 1rem; padding: 1rem 1.25rem; cursor: pointer;
+  list-style: none; position: relative; padding-right: 3rem; transition: background 0.2s ease;
+}
+.pp-tab > summary::-webkit-details-marker { display: none; }
+.pp-tab > summary::after {
+  content: "+"; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%);
+  font-size: 1.4rem; line-height: 1; opacity: 0.6; transition: transform 0.25s ease;
+}
+.pp-tab[open] > summary::after { content: "\2212"; }
+.pp-tab > summary:hover { background: rgba(128, 128, 128, 0.08); }
+.pp-tab-name { font-size: 1.2rem; font-weight: var(--weight-semibold); letter-spacing: -0.01em; }
+.pp-tab-blurb { font-size: 0.85rem; opacity: 0.6; }
+.pp-tab[open] > summary { border-bottom: 1px solid rgba(128, 128, 128, 0.35); }
+.pp-tab-body { padding: 1.5rem 1.25rem 1.75rem; }
+.pp-tab-body > :first-child { margin-top: 0; }
+.pp-tab-body > :last-child { margin-bottom: 0; }
+.pp-tab-body h3:first-child { margin-top: 0; }
+.pp h4 { font-size: 0.85rem; font-weight: var(--weight-semibold); margin: 1.75rem 0 0.5rem; opacity: 0.85; }
+@media (max-width: 600px) { .pp-tab > summary { flex-direction: column; gap: 0.2rem; } .pp-tab-body { padding: 1.25rem 0.9rem; } }
