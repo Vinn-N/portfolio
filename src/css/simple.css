@@ -168,3 +168,21 @@ body { background: var(--bg-primary); }
 .home .cw-all .yr { opacity: 0.55; }
 .home .cw-all .courses li { font-size: 0.88rem; }
 @media (max-width: 620px) { .home .cw-groups { grid-template-columns: 1fr; } }
+
+/* Result line that appears over a project image on hover */
+.home .card-image { position: relative; }
+.home .card-result {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  padding: 0.75rem; text-align: center; font-size: 0.82rem; font-weight: 600; line-height: 1.4;
+  color: #fff; background: rgba(20, 22, 24, 0.68); opacity: 0; transition: opacity 0.25s ease;
+}
+.home .card:hover .card-result, .home .card:focus-within .card-result { opacity: 1; }
+.home .card-badge {
+  display: table; margin: 0.35rem auto 0; padding: 0.1rem 0.5rem; border-radius: 999px;
+  border: 1px solid var(--sage-green); color: var(--sage-green);
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em;
+}
+/* No hover on touch screens: show the result as a strip along the bottom */
+@media (hover: none) {
+  .home .card-result { inset: auto 0 0; opacity: 1; padding: 0.4rem 0.5rem; font-size: 0.72rem; }
+}
