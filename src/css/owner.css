@@ -2,8 +2,10 @@
 :root { --ow-acc: #5E8157; --ow-ink: #3A3D40; --ow-paper: #FBF9F3; --ow-line: rgba(58, 61, 64, 0.16); }
 [data-theme="dark"] { --ow-acc: #9CAF88; --ow-ink: #f1f1f1; --ow-paper: #2a2a2a; --ow-line: rgba(255, 255, 255, 0.16); }
 
+/* The lock sits at the very bottom left of the page, and scrolls with it. */
+body { position: relative; }
 .ow-lock {
-  position: fixed; left: 14px; top: 14px; z-index: 1100; width: 40px; height: 40px; padding: 0;
+  position: absolute; left: 14px; bottom: 16px; z-index: 1100; width: 40px; height: 40px; padding: 0;
   display: flex; align-items: center; justify-content: center; cursor: pointer;
   border: 0; border-radius: 50%; background: var(--ow-acc); color: #fff; opacity: 1;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25); transition: transform 0.15s;
@@ -11,8 +13,6 @@
 [data-theme="dark"] .ow-lock { color: #1f1f1f; }
 .ow-lock svg { width: 20px; height: 20px; }
 .ow-lock:hover, .ow-lock:focus-visible { transform: scale(1.08); }
-/* Project pages have a navbar with a back link at the top: keep the lock out of its way, bottom left. */
-.ow-has-nav .ow-lock { left: 14px; top: auto; bottom: 16px; }
 
 .ow-bar {
   position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 900;
