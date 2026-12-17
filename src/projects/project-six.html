@@ -77,6 +77,7 @@
       <p>Before printing, we ran linear compression simulations in SolidWorks to estimate the effective Young&rsquo;s modulus, E*. Each model was compressed to 3% strain (kept in the linear regime), with the bottom face fixed to match the experiment. The effective modulus is the average stress on the loaded face divided by the applied strain.</p>
       <ul><li><b>Single unit cell:</b> E* &asymp; 523 MPa</li><li><b>2&times;2&times;2 tessellation:</b> E* &asymp; 510 MPa</li></ul>
       <p>The tessellation is the better prediction of the printed block, since it includes the load sharing between neighboring cells.</p>
+      <figure class="pp-fig"><img src="../assets/project/project-six/fea-von-mises.jpg" alt="von Mises stress contour on the unit cell from SolidWorks" loading="lazy" /><p class="pp-cap">von Mises stress on the unit cell from the SolidWorks FEA.</p></figure>
     </section>
 
     <section class="pp-sec">
@@ -97,7 +98,6 @@
       <ul><li><b>E*</b> &mdash; effective modulus, <b>637 MPa</b> (the steepest linear slope over a 1% strain window)</li><li><b>&sigma;<sub>y</sub></b> &mdash; yield strength, <b>14.3 MPa</b> (0.2% offset)</li><li><b>W</b> &mdash; toughness, <b>1.92 MJ/m&sup3;</b> (area under the loading curve to 10% strain)</li><li><b>E*/E<sub>s</sub></b> &mdash; normalized stiffness, <b>0.372</b>, against a monolithic pillar of the same polymer with E<sub>s</sub> = 1,713 MPa</li></ul>
       <figure class="pp-fig"><img src="../assets/project/project-six/stress-strain.png" alt="Engineering stress-strain curves of the metamaterial and the tetrakaidecahedron reference, with the FEM and experimental stiffness" loading="lazy" /><p class="pp-cap">Engineering stress&ndash;strain curves for our metamaterial and the tetrakaidecahedron reference, with the FEM stiffness (dashed) and the experimental stiffness.</p></figure>
       <p>Our FEM estimate of 509.5 MPa came in about 20% below the measured 637 MPa. The likely reasons are the idealized CAD geometry, printing defects, uncertainty in the measured dimensions, and the fact that the simulation was linear elastic while the experiment included yielding.</p>
-      <figure class="pp-fig"><img src="../assets/project/project-six/fea-von-mises.jpg" alt="von Mises stress contour on the unit cell from SolidWorks" loading="lazy" /><p class="pp-cap">von Mises stress on the unit cell from the SolidWorks FEA.</p></figure>
     </section>
   </main>
 
