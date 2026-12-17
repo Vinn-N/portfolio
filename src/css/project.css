@@ -38,6 +38,9 @@ html, body { height: auto !important; overflow-y: auto !important; }
 .pp-fig { margin: 1.5rem 0; }
 .pp-fig.narrow img { max-width: 520px; }
 .pp-fig img { width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto; }
+.pp-fig.small img { max-width: 320px; }
+.pp-pair.loops.portrait { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; max-width: 600px; margin: 0 auto; }
+.pp-pair.loops.portrait .pp-loop { width: 100%; height: auto; aspect-ratio: 640 / 1138; object-fit: cover; background: none; border-radius: 4px; }
 .pp-fig.md img { max-width: 480px; }
 .pp-fig.hero img { max-width: 560px; }
 .pp-fig.wide img { max-width: 100%; }
