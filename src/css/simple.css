@@ -227,31 +227,6 @@ body { background: var(--bg-primary); }
 /* space between sections */
 .home .skills + .proj-sec, .home .proj-sec + .proj-sec { margin-top: clamp(4rem, 9vw, 5.75rem); }
 
-/* slim top bar: section links + theme switch */
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-.topbar {
-  position: sticky; top: 0; z-index: 50; padding: 0 1.5rem 0 62px;
-  background: color-mix(in srgb, var(--bg-primary) 88%, transparent);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(128, 128, 128, 0.18);
-}
-@media (min-width: 900px) { .topbar { padding: 0 62px; } }
-.topbar-in { max-width: 732px; margin: 0 auto; height: 48px; display: flex; align-items: center; gap: 0.75rem; }
-.topbar nav {
-  flex: 1; min-width: 0; display: flex; gap: 0.1rem; overflow-x: auto; scrollbar-width: none;
-}
-.topbar nav::-webkit-scrollbar { display: none; }
-.topbar nav a {
-  flex: none; padding: 0.3rem 0.55rem; border: 1px solid transparent; border-radius: 3px;
-  font-size: 0.78rem; font-weight: 700; line-height: 1.2; color: var(--sage-green); text-decoration: none;
-  transition: opacity 0.2s ease, border-color 0.2s ease;
-}
-.topbar nav a:hover, .topbar nav a:focus-visible { opacity: 1; border-color: rgba(128, 128, 128, 0.32); }
-.topbar .theme-switch { flex: none; transform: scale(0.82); transform-origin: right center; }
-@media (max-width: 899px) { .topbar nav { -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); } }
-@media (max-width: 520px) { .topbar { padding-right: 0.75rem; } .topbar-in { gap: 0.25rem; } }
-.home .skills, .home .proj-sec { scroll-margin-top: 4.25rem; }
 
 .home .home-head { padding-top: clamp(1.25rem, 3vw, 2.25rem); }
 
@@ -259,11 +234,4 @@ html { scroll-behavior: smooth; }
 .home .home-head + .proj-sec { margin-top: clamp(2.75rem, 6vw, 3.75rem); }
 .home .proj-sec + .skills, .home .skills + .proj-sec { margin-top: clamp(4rem, 9vw, 5.75rem); }
 .home .card-info { text-align: left; }
-@media (max-width: 640px) {
-  .topbar { padding: 0 0.75rem; }
-  .topbar-in { height: auto; padding: 0.35rem 0; }
-  .topbar nav { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 0.1rem; overflow: visible; -webkit-mask-image: none; mask-image: none; }
-  .topbar nav a { padding: 0.3rem 0.4rem; font-size: 0.72rem; }
-  .home .skills, .home .proj-sec { scroll-margin-top: 5rem; }
-}
 .home .card-badge { margin-left: 0; margin-right: auto; }
