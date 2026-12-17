@@ -11,9 +11,8 @@
 [data-theme="dark"] .ow-lock { color: #1f1f1f; }
 .ow-lock svg { width: 20px; height: 20px; }
 .ow-lock:hover, .ow-lock:focus-visible { transform: scale(1.08); }
-/* Project pages have a navbar with a back link on the left: sit just after it. */
-.ow-has-nav .ow-lock { left: 200px; top: 20px; }
-@media (max-width: 768px) { .ow-has-nav .ow-lock { left: auto; right: 14px; top: 70px; } }
+/* Project pages have a navbar with a back link at the top: keep the lock out of its way, bottom left. */
+.ow-has-nav .ow-lock { left: 14px; top: auto; bottom: 16px; }
 
 .ow-bar {
   position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 900;
