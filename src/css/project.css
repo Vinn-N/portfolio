@@ -85,7 +85,7 @@ html, body { height: auto !important; overflow-y: auto !important; }
 .pp-flip-count { font-size: 0.8rem; opacity: 0.6; }
 
 /* ---- Rotatable 3D model ---- */
-.pp-viewer { position: relative; width: 100%; max-width: 580px; aspect-ratio: 16 / 10; margin: 0 auto; overflow: hidden; border-radius: 10px; background: #fff; cursor: grab; }
+.pp-viewer { position: relative; width: 100%; max-width: 580px; aspect-ratio: 16 / 10; margin: 0 auto; overflow: hidden; border-radius: 3px; background: #fff; cursor: grab; }
 .pp-viewer:active { cursor: grabbing; }
 .pp-viewer canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .pp-viewer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; cursor: inherit; }
@@ -127,5 +127,5 @@ html, body { height: auto !important; overflow-y: auto !important; }
 }
 
 /* soft corners on pictures and clips */
-.pp figure img, .pp img.pp-hero, .pp .pp-images img, .pp .pp-top5 img, .pp video { border-radius: 10px; }
+.pp figure img, .pp img.pp-hero, .pp .pp-images img, .pp .pp-top5 img, .pp video { border-radius: 3px; }
 .pp-viewer img { border-radius: 0; }

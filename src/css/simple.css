@@ -77,7 +77,7 @@ body { background: var(--bg-primary); }
 /* Section jump tiles */
 .home .jump {
   display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 2.5rem;
-  border: 1px solid rgba(52, 55, 59, 0.28); border-radius: 10px; overflow: hidden;
+  border: 1px solid rgba(52, 55, 59, 0.28); border-radius: 3px; overflow: hidden;
 }
 .home .jump-btn {
   position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 1.6rem;
@@ -188,4 +188,6 @@ body { background: var(--bg-primary); }
 }
 
 /* soft corners on pictures */
-.home .card-image, section.grid figure img { border-radius: 10px; }
+.home .card-image, section.grid figure img { border-radius: 3px; }
+.home .card-result { border-radius: 3px; }
+@media (hover: none) { .home .card-result { border-radius: 0 0 3px 3px; } }
