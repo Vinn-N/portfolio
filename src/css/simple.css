@@ -206,3 +206,16 @@ body { background: var(--bg-primary); }
 .home .pub-title { font-size: 0.95rem; line-height: 1.45; font-weight: 600; margin: 0 0 0.2rem; }
 .home .pub-sub { font-size: 0.82rem; line-height: 1.5; opacity: 0.7; margin: 0; }
 .home .pub-link { display: inline-block; font-size: 0.82rem; margin-top: 0.25rem; color: var(--sage-green); }
+
+/* boxed section headings, hairline continues from the box to the right edge */
+.home .proj-sec, .home .skills { container-type: inline-size; }
+.home .proj-sec h2, .home .skills h2 {
+  display: block; position: relative; width: fit-content;
+  padding: 0.45rem 0.9rem; border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 3px;
+  background: #fff; line-height: 1.25;
+}
+.home .proj-sec h2::after, .home .skills h2::after {
+  position: absolute; left: calc(100% + 1px); top: 50%; width: calc(100cqi - 100% - 2px);
+}
+[data-theme="dark"] .home .proj-sec h2, [data-theme="dark"] .home .skills h2,
+.dark .home .proj-sec h2, .dark .home .skills h2 { background: rgba(255, 255, 255, 0.06); }
