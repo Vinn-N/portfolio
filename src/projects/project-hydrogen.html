@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Hydrogen Cost Reduction – Vinn Nguyen</title>
+  <meta name="description" content="Stack-level and system-level modeling of where a PEM electrolyzer loses power, and how much that could cut the cost of green hydrogen. Best Poster, 1st Place Undergraduate, MERE 2026." />
+  <link rel="icon" href="../assets/favicon/favicon.ico?v=2" />
+  <link rel="canonical" href="https://nguyenvinn.com/src/projects/project-hydrogen.html" />
+  <meta name="theme-color" content="#F7F6F3" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Vinn Nguyen" />
+  <meta property="og:title" content="Green Hydrogen Cost Reduction – Vinn Nguyen" />
+  <meta property="og:description" content="Stack-level and system-level modeling of where a PEM electrolyzer loses power, and how much that could cut the cost of green hydrogen. Best Poster, 1st Place Undergraduate, MERE 2026." />
+  <meta property="og:url" content="https://nguyenvinn.com/src/projects/project-hydrogen.html" />
+  <meta property="og:image" content="https://nguyenvinn.com/src/assets/project/green-hydrogen/system.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Green Hydrogen Cost Reduction","description":"Stack-level and system-level modeling of where a PEM electrolyzer loses power, and how much that could cut the cost of green hydrogen. Best Poster, 1st Place Undergraduate, MERE 2026.","image":"https://nguyenvinn.com/src/assets/project/green-hydrogen/system.jpg","url":"https://nguyenvinn.com/src/projects/project-hydrogen.html","author":{"@type":"Person","name":"Vinn Nguyen","url":"https://nguyenvinn.com/"}}</script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/utilities.css" />
+  <link rel="stylesheet" href="../css/project.css?v=11" />
+  <script src="../js/project.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-left">
+        <li><a class="nav-link" href="../../">&larr; Back to Portfolio</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="theme-switch">
+          <input type="checkbox" id="switch" />
+          <label class="toggle-icons" for="switch">
+            <img class="moon" src="../assets/moon.svg" alt="Dark" />
+            <img class="sun" src="../assets/sun.svg" alt="Light" />
+          </label>
+        </div>
+      </div>
+      <div class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+    </div>
+  </nav>
+
+  <main class="pp">
+    <h1>Projecting the Cost Reduction of Green Hydrogen</h1>
+    <p class="pp-date">2025 &ndash; 2026 &middot; MIT 2.76 &amp; K. Lisa Yang GEAR Center &middot; With Samuel Heath, Arisa Kita and Benjamin Zeng</p>
+
+    <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/system.jpg" alt="Process diagram of a PEM electrolyzer system with its balance of plant" /><p class="pp-cap">A PEM electrolyzer system: the stack in the middle, and the balance of plant around it. Adapted from IRENA (2020).</p></figure>
+      
+    <p style="margin-top:1.75rem"><b>Summary:</b> Electricity is the largest part of what green hydrogen costs to make, so we modeled where a PEM electrolyzer system uses and loses power, both in the stack and in the equipment around it. We project that efficiency improvements could cut the levelized cost of hydrogen (LCOH) by about <b>$0.90/kg realistically</b>, and about $1.50/kg at the theoretical limit. The poster won <b>Best Poster, 1st Place Undergraduate</b> at MIT&rsquo;s 2026 Mechanical Engineering Research Exposition (MERE).</p>
+
+    <p style="margin-bottom:0.3rem"><b>Skills</b></p>
+    <ul><li>Electrochemical modeling: polarization and overpotential losses in PEM electrolyzers</li><li>Steady-state energy balance of a 50 kW electrolyzer system</li><li>Sensitivity analysis of stack and balance-of-plant parameters</li><li>Techno-economic analysis (LCOH)</li></ul>
+
+    <hr />
+
+    <section class="pp-sec">
+      <h2>Motivation</h2>
+      <p>Green hydrogen could help decarbonize steel, chemicals and heavy transport, but it is much more expensive to make than grey hydrogen from fossil fuels. Even early adopters need the price to drop by roughly $1&ndash;4.50/kg. Since electricity is around 82% of production cost in a DOE case study, we asked a simple question: how much cheaper can it get by using less power?</p>
+    </section>
+
+    <section class="pp-sec">
+      <h2>Approach</h2>
+      <p>Most prior work looks at either the electrolyzer stack or the balance of plant (compression, cooling, drying, water treatment, power electronics) on its own. We modeled both for the same system, a 40-cell, 50 kW PEM stack at 60&nbsp;&deg;C and 30&nbsp;bar, ran sensitivity analyses on each, and translated the power savings into $/kg of hydrogen at $0.08/kWh.</p>
+    </section>
+
+    <section class="pp-sec">
+      <h2>Stack Analysis</h2>
+      <p>The voltage needed to split water is the thermodynamic minimum plus activation, ohmic and concentration overpotentials, all of which grow with current density. At a typical 1.5&nbsp;A/cm&sup2; about 30% of the power is lost; at 9&nbsp;A/cm&sup2; it is about half, with ohmic losses growing the most.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/stack-losses.jpg" alt="Sankey diagrams of electrolyzer voltage losses at 1.5 and 9 amps per square centimeter" loading="lazy" /><p class="pp-cap">Where the applied voltage goes at low (left) and high (right) current density.</p></figure>
+      <p>We then varied each design and operating parameter by 10% to see which ones matter. Temperature had the largest effect, followed by membrane thickness and conductivity, then the catalyst exchange current densities. Moving those five together cuts stack power by about 3.5%.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/stack-sensitivity.jpg" alt="PEM cell schematic next to a sensitivity chart of voltage versus stack parameters" loading="lazy" /><p class="pp-cap">Sensitivity of cell voltage to a 10% change in each stack parameter.</p></figure>
+      
+    </section>
+
+    <section class="pp-sec">
+      <h2>Balance of Plant</h2>
+      <p>Outside the stack, hydrogen compression is about half of the remaining energy use. Power electronics and dryers are already very efficient, so the compressor and the chiller are where there is real room to improve.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/bop-breakdown.jpg" alt="Bar chart of balance of plant energy use by component, led by the hydrogen compressor" loading="lazy" /><p class="pp-cap">Share of balance-of-plant energy by component, with typical efficiencies.</p></figure>
+      <p>System energy use climbs with delivery pressure and falls with chiller COP, so right-sizing the compressor to the end use is one of the most effective levers.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/bop-sensitivity.jpg" alt="Plots of system specific energy consumption versus chiller COP and compressor outlet pressure" loading="lazy" /><p class="pp-cap">Sensitivity of system energy use to chiller COP (left) and compressor outlet pressure (right).</p></figure>
+      
+    </section>
+
+    <section class="pp-sec">
+      <h2>Results</h2>
+      <p>Stack improvements could save about $0.60/kg at a realistic 15% power reduction, and about $1.20/kg if every loss were eliminated. A better compressor (80% efficient) and chiller (COP 7.5) add about another $0.30/kg.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/green-hydrogen/lcoh-reduction.jpg" alt="Charts of levelized cost of hydrogen falling with stack and balance of plant efficiency improvements" loading="lazy" /><p class="pp-cap">Projected LCOH reduction from stack improvements (left) and balance-of-plant improvements (right).</p></figure>
+      
+    </section>
+
+    <section class="pp-sec">
+      <h2>Poster and Award</h2>
+      <p>We presented the work at MERE 2026, where it won Best Poster, 1st Place Undergraduate, and at the Electrochemical Society (ECS) meeting in Seattle (<a href="https://iopscience.iop.org/article/10.1149/MA2026-01361760mtgabs" target="_blank" rel="noopener">abstract</a>).</p>
+      <figure class="pp-fig wide"><div class="pp-pair tall"><img src="../assets/project/green-hydrogen/presenting.jpg" alt="Presenting the green hydrogen poster" loading="lazy" /><img src="../assets/project/green-hydrogen/award.jpg" alt="Holding the Best Poster award certificate at MERE 2026" loading="lazy" /></div><p class="pp-cap">Presenting the poster (left), and receiving 1st Place Undergraduate Best Poster (right).</p></figure>
+      <figure class="pp-fig "><img src="../assets/project/green-hydrogen/poster.jpg" alt="The full research poster" loading="lazy" /><p class="pp-cap">The full poster. Click to enlarge.</p></figure>
+      
+    </section>
+
+    <section class="pp-sec">
+      <h2>Reflection</h2>
+      <p>Efficiency alone does not close the gap to grey hydrogen. It gets meaningfully closer, but cheaper renewable electricity, lower capital costs and policy support have to do the rest. Our model is also steady-state and beginning-of-life; the next steps would be part-load behavior, degradation and capital cost, since those change which operating point is actually best.</p>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <div class="container"><p>&copy; Vinn Nguyen</p></div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/owner.js?v=4" defer></script>
+</body>
+</html>
