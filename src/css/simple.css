@@ -252,3 +252,5 @@ html { scroll-behavior: smooth; }
 @media (max-width: 899px) { .topbar nav { -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); } }
 @media (max-width: 520px) { .topbar { padding-right: 0.75rem; } .topbar-in { gap: 0.25rem; } }
 .home .skills, .home .proj-sec { scroll-margin-top: 4.25rem; }
+
+.home .home-head { padding-top: clamp(1.25rem, 3vw, 2.25rem); }
