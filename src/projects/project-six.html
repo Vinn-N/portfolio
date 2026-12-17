@@ -77,9 +77,10 @@
     <section class="pp-sec">
       <h2>Predicting stiffness with FEA</h2>
       <p>Before printing, we ran linear compression simulations in SolidWorks to estimate the effective Young&rsquo;s modulus, E*. Each model was compressed to 3% strain (kept in the linear regime), with the bottom face fixed to match the experiment. The effective modulus is the average stress on the loaded face divided by the applied strain.</p>
-      <ul><li><b>Single unit cell:</b> E* &asymp; 523 MPa</li><li><b>2&times;2&times;2 tessellation:</b> E* &asymp; 510 MPa</li></ul>
+      <ul><li><b>Single unit cell:</b> E* = (F/A) / &epsilon; = (486 N / 3.1&times;10<sup>&minus;5</sup> m&sup2;) / 0.03 &asymp; <b>523 MPa</b></li><li><b>2&times;2&times;2 tessellation:</b> E* = (F/A) / &epsilon; = (1.23&times;10<sup>4</sup> N / 8.047&times;10<sup>&minus;4</sup> m&sup2;) / 0.03 &asymp; <b>510 MPa</b></li></ul>
+      <figure class="pp-fig"><img src="../assets/project/project-six/fea-loaded-faces.jpg" alt="CAD of the single unit cell and the tessellation, with the loaded top faces highlighted in green" loading="lazy" /><p class="pp-cap">The loaded top faces (green) used for the force and area, on the single cell (left) and the tessellation (right).</p></figure>
       <p>The tessellation is the better prediction of the printed block, since it includes the load sharing between neighboring cells.</p>
-      <figure class="pp-fig"><img src="../assets/project/project-six/fea-von-mises.jpg" alt="von Mises stress contour on the unit cell from SolidWorks" loading="lazy" /><p class="pp-cap">von Mises stress on the unit cell from the SolidWorks FEA.</p></figure>
+      <figure class="pp-fig"><img src="../assets/project/project-six/fea-von-mises.jpg?v=2" alt="von Mises stress contour on the unit cell from SolidWorks" loading="lazy" /><p class="pp-cap">von Mises stress on the unit cell from the SolidWorks FEA.</p></figure>
     </section>
 
     <section class="pp-sec">
