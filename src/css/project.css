@@ -125,3 +125,7 @@ html, body { height: auto !important; overflow-y: auto !important; }
   .pv-name { font-size: 0.6rem; padding: 0.1rem 0.4rem; left: 11px; top: -9px; }
   .pv-dot { width: 14px; height: 14px; left: -7px; top: -7px; }
 }
+
+/* soft corners on pictures and clips */
+.pp figure img, .pp img.pp-hero, .pp .pp-images img, .pp .pp-top5 img, .pp video { border-radius: 10px; }
+.pp-viewer img { border-radius: 0; }

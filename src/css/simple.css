@@ -186,3 +186,6 @@ body { background: var(--bg-primary); }
 @media (hover: none) {
   .home .card-result { inset: auto 0 0; opacity: 1; padding: 0.4rem 0.5rem; font-size: 0.72rem; }
 }
+
+/* soft corners on pictures */
+.home .card-image, section.grid figure img { border-radius: 10px; }

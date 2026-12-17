@@ -1,5 +1,5 @@
 // Drag-to-rotate STL viewer for project pages:
-// <div class="pp-viewer" data-src="model.stl" data-color="#5E8157" data-rotate="x,y,z" data-labels='[...]'>
+// <div class="pp-viewer" data-src="model.stl" data-color="#B2C2A5" data-rotate="x,y,z" data-labels='[...]'>
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
@@ -32,7 +32,7 @@ document.querySelectorAll('.pp-viewer').forEach((el) => {
   renderer.domElement.style.touchAction = 'pan-y'; // let the page scroll on touch screens
   renderer.domElement.addEventListener('pointerdown', () => { controls.autoRotate = false; syncPlay(); });
 
-  // ---- view cube (click a face to snap to that view) + home / spin / fullscreen
+  // ---- home / spin / fullscreen buttons (the view cube is built but not shown)
   const ctl = document.createElement('div');
   ctl.className = 'pv-ctl';
   const cubeWrap = document.createElement('div');
@@ -122,7 +122,6 @@ document.querySelectorAll('.pp-viewer').forEach((el) => {
   cubeWrap.addEventListener('pointercancel', endDrag);
   cubeWrap.addEventListener('click', (e) => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
   cubeWrap.appendChild(cube);
-  ctl.appendChild(cubeWrap);
 
   const ICON = {
     home: '<svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></svg>',
@@ -204,7 +203,7 @@ document.querySelectorAll('.pp-viewer').forEach((el) => {
     geo.center();
     geo.computeBoundingSphere();
     const s = 1 / geo.boundingSphere.radius;
-    const color = new THREE.Color(el.dataset.color || '#5E8157');
+    const color = new THREE.Color(el.dataset.color || '#B2C2A5');
     mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color, roughness: 0.5, metalness: 0.15 }));
     mesh.scale.setScalar(s);
     // data-rotate="x,y,z" in degrees, to stand a CAD export upright
