@@ -235,3 +235,9 @@ body { background: var(--bg-primary); }
 .home .proj-sec + .skills, .home .skills + .proj-sec { margin-top: clamp(4rem, 9vw, 5.75rem); }
 .home .card-info { text-align: left; }
 .home .card-badge { margin-left: 0; margin-right: auto; }
+
+/* Fun Projects heading doubles as the link to the gallery */
+.home .sec-link { color: inherit; text-decoration: none; transition: color 0.2s ease; }
+.home .sec-link::after { content: " →"; display: inline-block; white-space: pre; color: var(--sage-green); transition: transform 0.25s ease; }
+.home .sec-link:hover { color: var(--sage-green); }
+.home .sec-link:hover::after { transform: translateX(3px); }
