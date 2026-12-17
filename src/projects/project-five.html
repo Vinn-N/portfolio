@@ -49,31 +49,40 @@
     <h1>AmazeAmazeAmaze and Buddy</h1>
     <p class="pp-date">Spring 2026 &middot; MIT 2.007 Design and Manufacturing I</p>
 
-    <img class="pp-hero" src="../assets/project/project-five/hero.jpg" alt="The finished 2.007 robot: aluminum chassis with chain-driven spinner, winch motors and a white Delrin trophy lift" />
+    <img class="pp-hero" src="../assets/project/project-five/hero.jpg?v=2" alt="The finished 2.007 robot: aluminum chassis with chain-driven spinner, winch motors and a white Delrin trophy lift" />
 
-    <figure class="pp-fig wide pp-model"><div class="pp-viewer" data-src="../assets/project/project-five/robot.stl" data-color="#B2C2A5" data-dist="2.9" data-rotate="90,0,0" data-labels='[{"p": [0.029, 0.181, -0.085], "t": "Sprocket &amp; Chain Mechanism"}, {"p": [0.011, 0.155, 0.546], "t": "Winch Mechanism"}, {"p": [0.001, -0.554, -0.493], "t": "Custom Front Latch"}, {"p": [-0.068, -0.395, 0.806], "t": "Custom Carabiner Latch"}, {"p": [0.428, -0.114, 0.445], "t": "Buddy Lap Robot"}]'><img src="../assets/project/project-five/hero.jpg" alt="The robot" /></div><p class="pp-cap">AmazeAmazeAmaze as a 3D model. Drag to rotate.</p></figure>
+    <figure class="pp-fig wide pp-model"><div class="pp-viewer" data-src="../assets/project/project-five/robot.stl" data-color="#B2C2A5" data-dist="2.9" data-rotate="90,0,0" data-labels='[{"p": [0.029, 0.181, -0.085], "t": "Sprocket &amp; Chain Mechanism"}, {"p": [0.011, 0.155, 0.546], "t": "Winch Mechanism"}, {"p": [0.001, -0.554, -0.493], "t": "Custom Front Latch"}, {"p": [-0.068, -0.395, 0.806], "t": "Custom Carabiner Latch"}, {"p": [0.428, -0.114, 0.445], "t": "Buddy Lap Robot"}]'><img src="../assets/project/project-five/hero.jpg?v=2" alt="The robot" /></div><p class="pp-cap">AmazeAmazeAmaze as a 3D model. Drag to rotate.</p></figure>
 
-    <p style="margin-top:1.75rem"><b>Summary:</b> Designed and built a robot from scratch for &ldquo;F.007: Design to Survive,&rdquo; the 2.007 Design and Manufacturing I competition, a Formula 1 themed game where two robots compete head-to-head on a shared race-themed table. This page follows the project from first concepts and hand calculations through prototyping, fabrication and testing, to a 704&ndash;675 match win.</p>
+    <p style="margin-top:1.75rem"><b>Summary:</b> Designed and built a robot from scratch for &ldquo;F.007: Design to Survive,&rdquo; the 2.007 Design and Manufacturing I competition, a Formula 1 themed game where two robots compete head-to-head on a shared race-themed table. This page follows the project from first concepts and hand calculations through prototyping, fabrication and testing, to an upset of the #1 seed robot.</p>
 
     <p style="margin-bottom:0.3rem"><b>Skills</b></p>
-    <ul><li>Mechanism design: chain and sprocket transmission, gearing, winch-driven lift</li><li>Sheet-metal fabrication and assembly</li><li>Embedded electronics: motors, servos, battery, microcontroller, radio control</li><li>Iterative prototyping and testing</li></ul>
+    <ul><li>Mechanism Design: chain and sprocket transmission, gearing, custom carabiner, winch-driven puller</li><li>Sheet-metal fabrication and assembly; machining (lathe + mill)</li><li>Embedded electronics: motors, servos, battery, microcontroller, radio control</li><li>Iterative prototyping and testing</li></ul>
 
     <hr />
 
     <section class="pp-sec">
-      <h2>Strategy and early prototypes</h2>
-      <p><b>Mini bot, then Buddy.</b> Before starting the main robot, I built a small mini bot as a warm-up for designing it. It began as a simple test chassis to work out the drive layout, then moved to a labeled prototype on a folded sheet-metal body. That warm-up turned into Buddy, my small 3D-printed robot that does laps and paired with the main robot, AmazeAmazeAmaze, at competition.</p>
-      <figure class="pp-fig wide"><div class="pp-strip"><img src="../assets/project/project-five/IMG_9612.jpg" alt="First test chassis for the mini bot" loading="lazy" /><img src="../assets/project/project-five/IMG_9680.jpg" alt="An early labeled prototype" loading="lazy" /><img src="../assets/project/project-five/IMG_0345.jpg" alt="The compact 3D-printed mini bot" loading="lazy" /></div><p class="pp-cap">The mini bot's journey: first test chassis, labeled prototype, and Buddy, the final compact 3D-printed version.</p></figure>
-      <p><b>Concept on paper.</b> Before any metal was cut for AmazeAmazeAmaze, I mapped the game's scoring actions against how hard each would be to build, to find a strategy that scored well without betting everything on the hardest mechanisms. Then I sketched the spin-wheel module by hand &mdash; bearings, spacers, sprockets and motor mounts &mdash; to work out how the pieces would stack on a shaft.</p>
+      <h2>Motivation</h2>
+      <p>This was my robot for MIT 2.007 Design and Manufacturing I. Every student designs, machines and programs their own robot from scratch in one semester, then competes with it head-to-head. The 2026 game, &ldquo;F.007: Design to Survive,&rdquo; was built around a Formula 1 race table, with points for tasks like spinning a tire, pulling tires and lifting a trophy.</p>
+    </section>
+
+    <section class="pp-sec">
+      <h2>Strategy</h2>
+      <p>Before any metal was cut for AmazeAmazeAmaze, I mapped the game's scoring actions against how hard each would be to build, to find a strategy that scored well without betting everything on the hardest mechanisms. Then I sketched the spin-wheel module by hand &mdash; bearings, spacers, sprockets and motor mounts &mdash; to work out how the pieces would stack on a shaft.</p>
       <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-five/notebook-strategy.jpg" alt="Preliminary strategy outline, weighing points against difficulty" loading="lazy" /><img src="../assets/project/project-five/notebook-sketch.jpg" alt="Hand sketch of the spin-wheel module" loading="lazy" /></div><p class="pp-cap">Preliminary strategy outline (left) and the first hand sketch of the spin-wheel module (right).</p></figure>
     </section>
 
     <section class="pp-sec">
-      <h2>Building the robot</h2>
+      <h2>Early Prototypes</h2>
+      <p><b>Mini bot, then Buddy.</b> Before starting the main robot, I built a small mini bot. It began as a simple test chassis to work out the drive layout, then moved to a labeled prototype on a folded sheet-metal body. That warm-up turned into Buddy, my small 3D-printed robot that does laps and paired with the main robot, AmazeAmazeAmaze, at competition.</p>
+      <figure class="pp-fig wide"><div class="pp-strip"><img src="../assets/project/project-five/IMG_9612.jpg?v=2" alt="First test chassis for the mini bot" loading="lazy" /><img src="../assets/project/project-five/IMG_9680.jpg" alt="An early labeled prototype" loading="lazy" /><img src="../assets/project/project-five/IMG_0345.jpg" alt="The compact 3D-printed mini bot" loading="lazy" /></div><p class="pp-cap">The mini bot's journey: first test chassis, labeled prototype, and Buddy, the final compact 3D-printed version.</p></figure>
+    </section>
+
+    <section class="pp-sec">
+      <h2>Fabrication</h2>
       <p>The final chassis uses sheet-metal side walls and a base, cut, bent and fastened together, carrying a microcontroller, battery and radio receiver wired to the drive motors and servos.</p>
       <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-five/IMG_9848.jpg" alt="Sheet-metal parts during assembly" loading="lazy" /><img src="../assets/project/project-five/IMG_9924.jpg" alt="Robot mid-assembly" loading="lazy" /></div><p class="pp-cap">Sheet-metal parts during fabrication (left) and the robot mid-assembly (right).</p></figure>
       <figure class="pp-fig wide"><img src="../assets/project/project-five/robot-front.jpg" alt="The finished robot from the front, showing the winch, sprocket and chain lift, and spinner arm" loading="lazy" /><p class="pp-cap">The finished robot: winch (left), sprocket and chain mechanism (center) and spinner arm (right).</p></figure>
-      <figure class="pp-fig wide"><img src="../assets/project/project-five/IMG_0092.jpg" alt="Top view of the electronics and drivetrain" loading="lazy" /><p class="pp-cap">Top view of the electronics and drivetrain.</p></figure>
+      <figure class="pp-fig wide"><img src="../assets/project/project-five/IMG_0092.jpg?v=2" alt="Top view of the electronics and drivetrain" loading="lazy" /><p class="pp-cap">Top view of the electronics and drivetrain.</p></figure>
     </section>
 
     <section class="pp-sec">
@@ -86,21 +95,21 @@
       <p>A second scoring action pulls a tire in with a carabiner, winched back by a separate geared motor pair, sized to output at least 3 N&middot;m of torque.</p>
       <figure class="pp-fig wide"><div class="pp-pair tall"><img src="../assets/project/project-five/IMG_0278-new.jpg" alt="The winch module on its own" loading="lazy" /><img src="../assets/project/project-five/IMG_0285.jpg" alt="The finalized winch mounted on the robot" loading="lazy" /></div><p class="pp-cap">The winch module (left) and the finalized winch on the robot (right).</p></figure>
       <figure class="pp-fig small"><img src="../assets/project/project-five/robot-winch-side.jpg" alt="Close view of the winch gears, motor and control electronics on the robot" loading="lazy" /><p class="pp-cap">The winch gearing, with the control board in the housing below.</p></figure>
-      <figure class="pp-fig wide"><video class="pp-video" controls preload="metadata" playsinline poster="../assets/project/project-five/winch-poster.jpg"><source src="../assets/project/project-five/winch.mp4" type="video/mp4" /></video><p class="pp-cap">Being tested and adjusted on the table before a run.</p></figure>
+      <figure class="pp-fig wide"><video class="pp-video" controls preload="metadata" playsinline poster="../assets/project/project-five/winch-poster.jpg?v=2"><source src="../assets/project/project-five/winch.mp4?v=2" type="video/mp4" /></video><p class="pp-cap">Being tested and adjusted on the table before a run.</p></figure>
       <h3>Attachment iteration</h3>
       <p>I built several small carabiner-style bracket plates with fasteners and a latch element, and tested them against the rails and the wheel on the competition table, iterating between versions.</p>
       <figure class="pp-fig wide"><div class="pp-strip"><img src="../assets/project/project-five/IMG_0141.jpg" alt="Bracket prototype on the table" loading="lazy" /><img src="../assets/project/project-five/IMG_0149.jpg" alt="Bracket prototype" loading="lazy" /><img src="../assets/project/project-five/IMG_0166.jpg" alt="Two bracket versions side by side" loading="lazy" /></div><p class="pp-cap">Bracket prototypes, from the first version to later iterations.</p></figure>
-      <figure class="pp-fig"><video class="pp-loop" src="../assets/project/project-five/attachment.mp4" autoplay loop muted playsinline preload="auto"></video><p class="pp-cap">Testing the attachment.</p></figure>
+      <figure class="pp-fig"><video class="pp-loop" src="../assets/project/project-five/attachment.mp4?v=2" autoplay loop muted playsinline preload="auto"></video><p class="pp-cap">Testing the attachment.</p></figure>
     </section>
 
     <section class="pp-sec">
-      <h2>An idea that didn't work</h2>
+      <h2>Late Idea</h2>
       <p>Early on, I prototyped a 3D-printed ratchet-and-pawl mechanism, meant to let the winch hold tension and lock in one direction without the motor fighting the load. It was a good idea on paper, but in practice the pawl didn't catch reliably under load, so I dropped it in favor of the simpler geared winch above. It's still one of the more important parts of the process &mdash; it's the iteration that told me what wouldn't work.</p>
       <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-five/IMG_0356.jpg" alt="Ratchet-and-pawl prototype, front" loading="lazy" /><img src="../assets/project/project-five/IMG_0358.jpg" alt="Ratchet-and-pawl prototype, side" loading="lazy" /></div><p class="pp-cap">The 3D-printed ratchet-and-pawl prototype that didn't make it onto the final robot.</p></figure>
     </section>
 
     <section class="pp-sec">
-      <h2>Design review and rules</h2>
+      <h2>Design Review and Rules</h2>
       <p><b>The final design review.</b> Partway through the build, I put together a full design review: the point strategy, the motor and gearing calculations for each mechanism, the hard design requirements, and the carabiner and spin-wheel iterations. Click through it below.</p>
       <div class="pp-flip" id="flip-review" data-slides='["../assets/project/project-five/review/slide-01.jpg", "../assets/project/project-five/review/slide-02.jpg", "../assets/project/project-five/review/slide-03.jpg", "../assets/project/project-five/review/slide-04.jpg", "../assets/project/project-five/review/slide-05.jpg", "../assets/project/project-five/review/slide-06.jpg", "../assets/project/project-five/review/slide-07.jpg", "../assets/project/project-five/review/slide-08.jpg", "../assets/project/project-five/review/slide-09.jpg", "../assets/project/project-five/review/slide-10.jpg", "../assets/project/project-five/review/slide-11.jpg", "../assets/project/project-five/review/slide-12.jpg", "../assets/project/project-five/review/slide-13.jpg", "../assets/project/project-five/review/slide-14.jpg", "../assets/project/project-five/review/slide-15.jpg", "../assets/project/project-five/review/slide-16.jpg", "../assets/project/project-five/review/slide-17.jpg", "../assets/project/project-five/review/slide-18.jpg", "../assets/project/project-five/review/slide-19.jpg"]'><div class="pp-flip-frame"><img src="../assets/project/project-five/review/slide-01.jpg" alt="2.007 design review: point breakdown, calculations and design choices" /></div><div class="pp-flip-bar"><button type="button" class="pp-flip-btn pp-flip-prev" disabled onclick="flipNav('flip-review', -1)">&larr; Prev</button><span class="pp-flip-count">1 / 19</span><button type="button" class="pp-flip-btn pp-flip-next" onclick="flipNav('flip-review', 1)">Next &rarr;</button></div></div>
       <p><b>Competition rules and scoring.</b> The game, &ldquo;F.007: Design to Survive,&rdquo; scores points through the racetrack and road debris, a spinning-tire bonus, tire changes, a spare-tire pull multiplier, a champagne-bottle multiplier, and the trophy lift.</p>
@@ -108,13 +117,18 @@
     </section>
 
     <section class="pp-sec">
-      <h2>Competition day</h2>
+      <h2>Competition</h2>
       <p>AmazeAmazeAmaze and Buddy ran on the F.007 table against another team's robot.</p>
       <figure class="pp-fig wide"><img src="../assets/project/project-five/IMG_0449-2.jpg" alt="AmazeAmazeAmaze and Buddy on the competition floor with the controller" loading="lazy" /><p class="pp-cap">AmazeAmazeAmaze and Buddy on the competition floor.</p></figure>
       <figure class="pp-fig wide"><div class="pp-pair"><img src="../assets/project/project-five/IMG_9663.jpg" alt="The Formula 1 themed competition table" loading="lazy" /><img src="../assets/project/project-five/IMG_0469.jpg" alt="Me and my competition partner at the track" loading="lazy" /></div><p class="pp-cap">The competition table (left), and me with my partner at the track (right).</p></figure>
       <p>The robot won its match, 704&ndash;675. This is the moment I'm proudest of on this project:</p>
       <figure class="pp-fig wide"><video class="pp-video finale" controls preload="metadata" playsinline poster="../assets/project/project-five/result-poster.jpg"><source src="../assets/project/project-five/result.mp4" type="video/mp4" /></video></figure>
       <figure class="pp-fig narrow"><img src="../assets/project/project-five/IMG_8445.jpg" alt="Celebrating the match win on the competition floor" loading="lazy" /><p class="pp-cap">Celebrating the win.</p></figure>
+    </section>
+
+    <section class="pp-sec">
+      <h2>Reflection</h2>
+      <p>AmazeAmazeAmaze upset the #1 seed robot and won the MacGyver Prize for creative use of adapted parts. The biggest lesson was to test on the real table early and often: the carabiner went through several versions there, and the ratchet-and-pawl looked right on paper but didn't hold under load. Dropping it for a simpler geared winch made the robot more reliable.</p>
     </section>
   </main>
 
