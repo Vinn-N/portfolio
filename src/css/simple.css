@@ -254,3 +254,16 @@ html { scroll-behavior: smooth; }
 .home .skills, .home .proj-sec { scroll-margin-top: 4.25rem; }
 
 .home .home-head { padding-top: clamp(1.25rem, 3vw, 2.25rem); }
+
+.home .skills { margin-top: 0; }
+.home .home-head + .proj-sec { margin-top: clamp(2.75rem, 6vw, 3.75rem); }
+.home .proj-sec + .skills, .home .skills + .proj-sec { margin-top: clamp(4rem, 9vw, 5.75rem); }
+.home .card-info { text-align: left; }
+@media (max-width: 640px) {
+  .topbar { padding: 0 0.75rem; }
+  .topbar-in { height: auto; padding: 0.35rem 0; }
+  .topbar nav { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 0.1rem; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .topbar nav a { padding: 0.3rem 0.4rem; font-size: 0.72rem; }
+  .home .skills, .home .proj-sec { scroll-margin-top: 5rem; }
+}
+.home .card-badge { margin-left: 0; margin-right: auto; }

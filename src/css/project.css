@@ -131,3 +131,19 @@ html, body { height: auto !important; overflow-y: auto !important; }
 .pp-viewer img { border-radius: 0; }
 
 .navbar .nav-left .nav-link { color: var(--sage-green); font-weight: 700; }
+
+/* back link and theme switch line up with the text column */
+.navbar .container { max-width: 780px; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+.navbar .nav-left { padding-left: 0; margin-left: 0; }
+.navbar .nav-left .nav-link { padding-left: 0; }
+/* section headings match the homepage */
+.pp .pp-sec { container-type: inline-size; }
+.pp .pp-sec > h2 {
+  display: block; position: relative; width: fit-content; max-width: 100%;
+  padding: 0.4em 0.75em; line-height: 1.25;
+  border: 1px solid rgba(128, 128, 128, 0.32); border-radius: 3px;
+}
+.pp .pp-sec > h2::after {
+  content: ""; position: absolute; left: 100%; top: 50%; width: calc(100cqi - 100% - 2px);
+  border-top: 1px solid rgba(128, 128, 128, 0.32); transform: translateY(-0.5px);
+}

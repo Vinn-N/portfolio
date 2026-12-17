@@ -62,14 +62,14 @@
     <link rel="stylesheet" href="src/css/style.css" />
     <link rel="stylesheet" href="src/css/utilities.css" />
 
-    <link rel="stylesheet" href="src/css/simple.css?v=14" />
+    <link rel="stylesheet" href="src/css/simple.css?v=15" />
     <script src="src/js/analytics.js" defer></script>
 </head>
 
   <body>
     <div class="topbar">
       <div class="topbar-in">
-        <nav aria-label="Sections"><a href="#skills">Skills</a><a href="#engineering">Engineering</a><a href="#research">Research</a><a href="#awards">Awards</a><a href="#publications">Publications</a><a href="#fun">Fun</a></nav>
+        <nav aria-label="Sections"><a href="#engineering">Engineering</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#publications">Publications</a><a href="#fun">Fun</a></nav>
         <div class="theme-switch">
           <input type="checkbox" id="switch" />
           <label class="toggle-icons" for="switch" aria-label="Toggle theme">
@@ -91,16 +91,6 @@
           </p>
         </div>
       </header>
-
-      <section id="skills" class="skills" aria-labelledby="skills-h">
-        <h2 id="skills-h">Skills</h2>
-        <div class="skill-grid">
-          <div class="skill-group"><h3>Design &amp; analysis</h3><ul><li>SolidWorks (CAD + FEA)</li><li>Onshape</li><li>Fusion 360</li><li>Engineering drawings</li><li>Design for manufacturing</li></ul></div>
-          <div class="skill-group"><h3>Programming &amp; controls</h3><ul><li>TwinCAT (PLC)</li><li>MATLAB</li><li>Python</li><li>Arduino</li><li>Raspberry Pi</li></ul></div>
-          <div class="skill-group"><h3>Manufacturing</h3><ul><li>Injection molding</li><li>Thermoforming</li><li>CNC machining</li><li>Lathe</li><li>Mill</li><li>Waterjet</li><li>FDM 3D printing</li><li>MIG welding</li><li>Soldering</li><li>Sheet metal</li><li>Hand tools</li></ul></div>
-          <div class="skill-group"><h3>Thermal &amp; testing</h3><ul><li>Compressor testing</li><li>Test stand design</li><li>Heat exchanger fabrication</li></ul></div>
-        </div>
-      </section>
 
       <section id="engineering" class="proj-sec">
         <h2>Engineering</h2>
@@ -126,7 +116,7 @@
 
         <div class="card">
           <a class="card-link" href="src/projects/project-six.html" aria-label="Mechanical Metamaterial Unit Cell"></a>
-          <div class="card-image" style="background-image: url('src/assets/project/project-six/hero.jpg');"><span class="card-result">Printed at micron scale, tested in an SEM: 637 MPa modulus</span></div>
+          <div class="card-image" style="background-image: url('src/assets/project/project-six/card.jpg');"><span class="card-result">Printed at micron scale, tested in an SEM: 637 MPa modulus</span></div>
           <p class="card-info">Mechanical Metamaterial Unit Cell</p>
         </div>
 
@@ -144,10 +134,6 @@
         </div>
 
 
-        <div class="card soon" aria-disabled="true">
-          <div class="card-image card-placeholder"><span>In progress</span></div>
-          <p class="card-info">2.009 Product Design Capstone</p>
-        </div>
 
         </div>
       </section>
@@ -175,6 +161,16 @@
         </div>
       </section>
 
+      <section id="skills" class="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">Skills</h2>
+        <div class="skill-grid">
+          <div class="skill-group"><h3>Design &amp; analysis</h3><ul><li>SolidWorks (CAD + FEA)</li><li>Onshape</li><li>Fusion 360</li><li>Engineering drawings</li><li>Design for manufacturing</li></ul></div>
+          <div class="skill-group"><h3>Programming &amp; controls</h3><ul><li>TwinCAT (PLC)</li><li>MATLAB</li><li>Python</li><li>Arduino</li><li>Raspberry Pi</li></ul></div>
+          <div class="skill-group"><h3>Manufacturing</h3><ul><li>Injection molding</li><li>Thermoforming</li><li>CNC machining</li><li>Lathe</li><li>Mill</li><li>Waterjet</li><li>FDM 3D printing</li><li>MIG welding</li><li>Soldering</li><li>Sheet metal</li><li>Hand tools</li></ul></div>
+          <div class="skill-group"><h3>Thermal &amp; testing</h3><ul><li>Compressor testing</li><li>Test stand design</li><li>Heat exchanger fabrication</li></ul></div>
+        </div>
+      </section>
+
       <section id="awards" class="proj-sec pubs">
         <h2>Awards &amp; Honors</h2>
         <ul class="pub-list">
@@ -196,9 +192,19 @@
         <h2>Fun Projects</h2>
         <div class="grid">
         <div class="card">
-          <a class="card-link" href="src/projects/fun-projects.html" aria-label="Fun Projects"></a>
+          <a class="card-link" href="src/projects/fun-projects.html" aria-label="LED Pho Sign"></a>
           <div class="card-image" style="background-image: url('src/assets/project/fun/pho-sign-card.jpg');"></div>
-          <p class="card-info">Fun Projects</p>
+          <p class="card-info">LED Pho Sign</p>
+        </div>
+        <div class="card">
+          <a class="card-link" href="src/projects/fun-projects.html" aria-label="3D-Printed Mask"></a>
+          <div class="card-image" style="background-image: url('src/assets/project/fun/mask-card.jpg');"></div>
+          <p class="card-info">3D-Printed Mask</p>
+        </div>
+        <div class="card">
+          <a class="card-link" href="src/projects/fun-projects.html" aria-label="Wood Carving"></a>
+          <div class="card-image" style="background-image: url('src/assets/project/fun/carving-card.jpg');"></div>
+          <p class="card-info">Wood Carving</p>
         </div>
         </div>
       </section>
