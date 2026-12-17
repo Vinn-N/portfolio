@@ -191,3 +191,18 @@ body { background: var(--bg-primary); }
 .home .card-image, section.grid figure img { border-radius: 3px; }
 .home .card-result { border-radius: 3px; }
 @media (hover: none) { .home .card-result { border-radius: 0 0 3px 3px; } }
+
+/* section headings with a hairline to the right edge */
+.home .proj-sec h2, .home .skills h2 { display: flex; align-items: center; gap: 1rem; }
+.home .proj-sec h2::after, .home .skills h2::after { content: ""; flex: 1; border-top: 1px solid rgba(128, 128, 128, 0.3); }
+.home .skills { margin-top: 3.5rem; }
+.home .jump { margin-top: 3.5rem; margin-bottom: 4rem; }
+.home .proj-sec + .proj-sec { margin-top: 5rem; }
+
+/* publications and awards */
+.home .pub-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; }
+.home .pub-list li { display: grid; grid-template-columns: 3.25rem 1fr; gap: 0.75rem; margin: 0; padding: 0; }
+.home .pub-year { font-size: 0.85rem; line-height: 1.5; opacity: 0.5; font-variant-numeric: tabular-nums; }
+.home .pub-title { font-size: 0.95rem; line-height: 1.45; font-weight: 600; margin: 0 0 0.2rem; }
+.home .pub-sub { font-size: 0.82rem; line-height: 1.5; opacity: 0.7; margin: 0; }
+.home .pub-link { display: inline-block; font-size: 0.82rem; margin-top: 0.25rem; color: var(--sage-green); }
