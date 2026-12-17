@@ -68,6 +68,8 @@
       <h2>Design</h2>
       <p><b>Starting from my own cell.</b> Each of us designed a unit cell on our own first. Mine is a cube frame with crossing diagonal struts through its faces and center. In SolidWorks, a 5% compression predicted an effective modulus of about 174&ndash;202 MPa for the single cell, depending on loading direction, and about 346&ndash;398 MPa for a tessellation.</p>
       <figure class="pp-fig"><img src="../assets/project/project-six/cube-cell.jpg" alt="CAD of my individual cube-frame unit cell" loading="lazy" /><p class="pp-cap">My individual design: a cube frame with crossing diagonal struts.</p></figure>
+      <p><b>FEA and effective modulus.</b> I compressed the cell to 5% strain in three directions and calculated the effective modulus from the reaction force: E* = &sigma;<sub>zz</sub> / &epsilon;<sub>zz</sub>, where &sigma;<sub>zz</sub> = F<sub>z</sub> / A<sub>z</sub> is the average stress on the loaded face.</p>
+      <figure class="pp-fig wide"><img src="../assets/project/project-six/cube-cell-fea.jpg" alt="Three von Mises stress contours of the cube-frame unit cell, one for each loading direction" loading="lazy" /><p class="pp-cap">von Mises stress for each loading direction. E* = 202 MPa (left), 174.4 MPa (middle) and 174.6 MPa (right).</p></figure>
       <p><b>Combining designs.</b> As a group, we took elements from each member&rsquo;s design to arrive at one final unit cell. It is a star-shaped lattice of intersecting struts that tie together at shared nodes. It is mostly open space, so the question is how much stiffness the strut layout can carry. The cell was tessellated into a block of repeating cells for printing.</p>
       
     </section>
